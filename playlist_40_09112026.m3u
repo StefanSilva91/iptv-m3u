@@ -21,7 +21,7 @@ http://alphaxpanel.com:80/Lap/Lap/273582
 http://alphaxpanel.com:80/Lap/Lap/273581
 #EXTINF:-1 tvg-id="SportTV7.pt" tvg-name="Sport TV 7 FHD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_7.png" group-title="Desporto",Sport TV 7 [SD] [B+]
 http://alphaxpanel.com:80/Lap/Lap/631220
-#EXTINF:-1 tvg-id="SportTVPlus.pt" tvg-name="Sport TV+ UHD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_PLUS.png" group-title="Desporto",Sport TV+ [HD] [A+]
+#EXTINF:-1 tvg-id="SportTVPlus.pt" tvg-name="Sport TV+ UHD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_PLUS.png" group-title="Desporto",Sport TV+ [HD] [B+]
 http://alphaxpanel.com:80/Lap/Lap/728083
 #EXTINF:-1 tvg-id="SportTVPlus.pt" tvg-name="Sport TV+" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_PLUS.png" group-title="Desporto",Sport TV+ [HD] [B+]
 http://alphaxpanel.com:80/Lap/Lap/273598
