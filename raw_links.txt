@@ -1,3 +1,12 @@
+playlist_174_12122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_174_12122026.m3u
+
+playlist_251_12122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_251_12122026.m3u
+
+playlist_31_12122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_31_12122026.m3u
+
 playlist_4_21112026.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_4_21112026.m3u
 
