@@ -1,17 +1,11 @@
 playlist_11_14122026.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_11_14122026.m3u
 
-playlist_1_21122026.m3u
-https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_1_21122026.m3u
-
 playlist_29_1_14122026.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_29_1_14122026.m3u
 
 playlist_2_21122026.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_2_21122026.m3u
-
-playlist_42_14122026.m3u
-https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_42_14122026.m3u
 
 playlist_46_14122026.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_46_14122026.m3u
@@ -22,17 +16,44 @@ https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_53_211120
 playlist_57_14122026.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_57_14122026.m3u
 
-playlist_63_14122026.m3u
-https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_63_14122026.m3u
+playlist_iptvlinkseuro_4_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvlinkseuro_4_22122026.m3u
 
-playlist_66_14122026.m3u
-https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_66_14122026.m3u
+playlist_iptvlinkseuro_6_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvlinkseuro_6_22122026.m3u
 
-playlist_74_14122026.m3u
-https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_74_14122026.m3u
+playlist_iptvlinkseuro_7_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvlinkseuro_7_22122026.m3u
 
-playlist_92_14122026.m3u
-https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_92_14122026.m3u
+playlist_iptvlinkseuro_8_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvlinkseuro_8_22122026.m3u
+
+playlist_iptvlinkseuro_9_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvlinkseuro_9_22122026.m3u
+
+playlist_iptvregion_18_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvregion_18_22122026.m3u
+
+playlist_iptvregion_1_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvregion_1_22122026.m3u
+
+playlist_iptvregion_2_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_iptvregion_2_22122026.m3u
+
+playlist_m3umax_10_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_m3umax_10_22122026.m3u
+
+playlist_m3umax_11_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_m3umax_11_22122026.m3u
+
+playlist_m3umax_12_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_m3umax_12_22122026.m3u
+
+playlist_m3umax_2_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_m3umax_2_22122026.m3u
+
+playlist_m3umax_4_22122026.m3u
+https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/playlist_m3umax_4_22122026.m3u
 
 portugal_tv_1.m3u
 https://raw.githubusercontent.com/StefanSilva91/iptv-m3u/main/portugal_tv_1.m3u

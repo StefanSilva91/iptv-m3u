@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="Benfica TV HD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",Benfica TV [FHD] [B]
+http://195.128.27.127:80/Kendra/Kendra/722192
+#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="Benfica TV HD HD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",Benfica TV [FHD] [C]
+http://195.128.27.127:80/Kendra/Kendra/722191
+#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="Benfica TV HD UHD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",Benfica TV [FHD] [B]
+http://195.128.27.127:80/Kendra/Kendra/722190
